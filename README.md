@@ -35,30 +35,30 @@ Whippet: Slashing Joules per Token at the Edge
 > If your project is not in scope, it will not be sent for assessment. We will tell you the reason why.
 > Your answer can be up to 400 words long.
 
-<!-- Draft 3 for the Whippet story, in plain language with bullets. 391 words of 400 with the bullet markers counted, 383 without. Theme 1, priority edge inference. It credits Cambridge and Imperial for PLENA and names what the open release covers. Sources for every fact are in research_notes.md, sections 13 and 14. -->
+<!-- Draft 4 for the Whippet story, in plain language with bullets. 393 words of 400 with the bullet markers counted, 385 without. Theme 1, priority edge inference. It credits Cambridge and Imperial for PLENA, names what the open release covers and states that Quettaflop AI develops the software kernels. Sources for every fact are in research_notes.md, sections 13, 14 and 19. -->
 
 This project addresses Theme 1, Compute, under the priority edge inference. Whippet is a chip design that reduces the energy robots and other embedded devices use to run language models and AI agents.
 
-Novel technology. Whippet is an accelerator, a processor specialised for language models, that a chip maker builds into its own chip. It builds on PLENA, our joint work with the University of Cambridge and Imperial College London, accepted at ISCA 2026, and has three hardware innovations.
+Novel technology. Whippet is an accelerator, a processor specialised for language models, that a chip maker builds into its own chip. It builds on PLENA, our joint work with the University of Cambridge and Imperial College London, accepted at ISCA 2026, and combines three hardware techniques.
 
-- A flattened systolic array, a long and narrow arithmetic unit, matches the calculations of long tasks, which leave square units underused.
+- A flattened systolic array, a long and narrow arithmetic unit, matches the calculations of long tasks.
 - The model and the record of the task are stored with as few as 4 bits for each number.
 - Attention is computed in one pass with intermediate data kept on the chip, a method called FlashAttention.
 
 An automated design tool adapts the accelerator to each customer's model and power budget.
 
-Market need. The PLENA study shows that AI agents consume about 100 times more tokens for each request than chat. Devices must run such agents within small memory and power budgets. The UK AI Hardware Plan expects "application-specific chips, particularly those tailored towards inference, edge and embodied AI, AI agents and specific AI models".
+Market need. The PLENA study shows that AI agents consume about 100 times more tokens for each request than chat. Devices must run them within small memory and power budgets. The UK AI Hardware Plan expects "application-specific chips, particularly those tailored towards inference, edge and embodied AI, AI agents and specific AI models".
 
 Customers and end users. Our customers are device makers with chip teams and semiconductor companies that supply robots and embedded devices. End users operate these devices.
 
-UK capability. The project advances UK chip design, which the UK AI Hardware Plan names as a UK strength.
+UK capability. The project advances chip design, which the UK AI Hardware Plan names as a UK strength.
 
 - The University will release the chip description and the design tools under the open source Apache 2.0 licence, so any UK team can build on them.
-- Quettaflop AI, a UK company, will sell customised and silicon-proven designs worldwide.
+- Quettaflop AI, a UK company, will develop the software kernels that run AI models on the chip, and sell the complete AI system worldwide.
 
-Downstream route. In simulations of data centre systems, PLENA reached up to 4.04 times the energy efficiency of an NVIDIA A100 graphics processor.
+Downstream route. In simulations of data centre systems, PLENA reached up to 4.04 times the energy efficiency of an NVIDIA A100.
 
-- Phase 1 tests feasibility at the edge. It adds energy as a design goal, runs a robot reference design on a reprogrammable FPGA chip, and completes a chip layout with power results.
+- Phase 1 selects a robot reference design by simulation with energy as a goal, runs a reduced version on a reprogrammable FPGA chip, and completes a chip layout with power results.
 - Phase 2 will manufacture a test chip and deliver proven designs to first customers before 2030.
 - The call lists edge and embodied projects as likely candidates for the Scaling Inference Lab. Quettaflop AI is the technology partner for its first cluster.
 
@@ -148,7 +148,7 @@ Three consequences follow if the problem remains.
 > Do not consider market sizing, project management or risks in your answer.
 > Your answer can be up to 400 words long.
 
-<!-- Draft 1 for the Whippet story, in plain language with bullets. 390 words of 400 with the bullet markers counted, 384 without. It replaces the LARK draft, which stays in the git history. Every PLENA figure was checked against the paper or the project page. Sources are in research_notes.md, sections 13 and 14. -->
+<!-- Draft 2 for the Whippet story, in plain language with bullets. 393 words of 400 with the bullet markers counted, 387 without. It replaces the LARK draft, which stays in the git history. Every PLENA figure was checked against the paper or the project page. Sources are in research_notes.md, sections 13, 14 and 19. -->
 
 Whippet is a chip design for running language models and AI agents on robots and embedded devices. Its goal is the lowest energy for each token within the memory and battery limits of the device.
 
@@ -162,16 +162,16 @@ PLENA includes the hardware design, the software that prepares AI models for the
 
 - It adds energy to the simulator and checks it against detailed circuit results.
 - It models the memory used in edge devices instead of data centre memory.
-- It builds a reference design for a robot task, runs it on a reprogrammable FPGA chip, and completes a chip layout with power results.
+- It selects a reference design for a robot task by simulation, runs a reduced version on a reprogrammable FPGA chip, and completes a chip layout with power results.
 
-We will report joules per token against an NVIDIA robot module on the same AI model and task. This contributes directly to the Theme 1 outcome of reduced energy consumption for AI inference.
+We will report joules per token against an NVIDIA robot module on the same AI model and task. This contributes to the Theme 1 outcome of reduced energy consumption for AI inference.
 
 #### 14. Benefits
 > Outline the benefits you expect to result from your innovation in more detail.
 > In your explanation, include specific metrics or indicators that you intend to use to measure these benefits.
 > Your answer can be up to 400 words long.
 
-<!-- Draft 1 for the Whippet story, in plain language with bullets. 389 words of 400 with the bullet markers counted, 379 without. The targets are proposals for the applicant to confirm. Sources and the points to confirm are in research_notes.md, section 17. -->
+<!-- Draft 2 for the Whippet story, in plain language with bullets. 393 words of 400 with the bullet markers counted, 383 without. The target of feedback from three companies is a proposal that the applicant has not yet confirmed. Sources are in research_notes.md, sections 17 and 19. -->
 
 Whippet's main benefit is less energy for each token on robots and embedded devices. This gives longer battery time, more capable AI and lower electricity use.
 
@@ -184,9 +184,9 @@ Phase 1 measures four indicators.
 
 Four groups benefit.
 
-- Device makers and chip companies receive a design fitted to their AI model and power budget through Quettaflop AI, and an alternative to a single supplier. Our Phase 1 target is three companies that assess the reference design.
+- Device makers and chip companies receive a complete AI system fitted to their model and power budget, and an alternative to a single supplier. The University designs the chip and Quettaflop AI develops its software kernels. Our Phase 1 target is feedback from three such companies on the design.
 - Robot operators gain working time. One research robot has a 216 Wh battery and uses 30 W for sensors and motors. A 130 W AI computer at full power limits it to about 1.4 hours. Half the energy for each token gives about 2.3 hours.
-- Users keep sensitive data on the device and off the network.
+- Users keep sensitive data on the device.
 - UK chip designers can build on the open release. Two researchers gain chip design experience in Edinburgh, which will host the UK Advanced Chip Design Academy. Scotland's 2026 AI Strategy proposes "leading in low-energy, semiconductor-enabled data centre and edge-AI technologies".
 
 This supports the Theme 1 outcomes of reduced energy consumption for AI inference and new UK export opportunities.
@@ -194,7 +194,7 @@ This supports the Theme 1 outcomes of reduced energy consumption for AI inferenc
 Two negative effects are possible.
 
 - Storage with 4 bits can reduce accuracy. The accuracy rule is a fixed limit in the design tool, and the record of the task can use 8 bits.
-- Manufacture has a carbon cost. A 2026 study attributes 84 to 87% of the environmental impact of AI on phones to it. Whippet is therefore built into a chip that the device already needs, and the design tool keeps chip size as a goal.
+- Manufacture has a carbon cost. A 2026 study attributes 84 to 87% of the environmental impact of AI on phones to it. Whippet is therefore built into a chip that the device already needs, and chip size is a design goal.
 
 #### 15. What are the key milestones you are aiming to achieve through this award?
 > You must focus specifically on what the funding from this competition will enable you to do.
@@ -202,28 +202,58 @@ Two negative effects are possible.
 > You don’t need to provide the full project plan in the answer to this question.
 > Your answer can be up to 400 words long.
 
-<!-- Draft 1 for the Whippet story, in plain language with bullets. 377 words of 400 with the bullet markers counted, 368 without. The dates, pass marks and tasks are proposals for the applicant to confirm. Sources and the points to confirm are in research_notes.md, section 17. -->
+<!-- Draft 2 for the Whippet story, in plain language with bullets. 388 words of 400 with the bullet markers counted, 379 without. The months in which Quettaflop AI delivers the software kernels are a proposal. Sources are in research_notes.md, sections 17 and 19. -->
 
 Phase 1 runs for nine months from June 2027. It answers one question. Can Whippet halve the energy for each token of today's robot computers, within the memory and power limits of a device? Six milestones lead to the answer.
 
-- Month 2. Baseline. We measure joules per token and tokens per second on an NVIDIA robot module with a certified power analyser. We record the whole module and its graphics processor, which the module reports separately. We use two tasks, the MLCommons test for AI agents on devices and one open robot AI model. We fix the memory and power limits of the target device. The output is a public baseline report.
+- Month 2. Baseline. We measure joules per token and tokens per second on an NVIDIA robot module with a certified power analyser. We use two tasks, the MLCommons test for AI agents on devices and one open robot AI model. We fix the memory and power limits of the target device. The output is a public baseline report.
 - Month 3. Accuracy decision. We test 4-bit storage on both tasks in software. The pass mark is the rule of the MLCommons test, at least 97% of the reference score. If the 4-bit record of the task fails, the design continues with 8 bits for the record.
 - Month 4. Energy in the simulator. The simulator reports energy and models the memory used in devices. Success means power figures within 10% of detailed circuit results.
-- Month 6. Reference design. The design tool selects one design for the target device. Success means a predicted halving of joules per token against the baseline, within the accuracy rule.
-- Month 8. Working prototype. A reduced version of the design runs a language model of at least 1 billion parameters on a reprogrammable FPGA chip. Success means outputs identical to the simulator and measured speed within 10% of its prediction.
+- Month 6. Reference design. The design tool selects one design for the target device by simulation. Quettaflop AI delivers the software kernels, the low-level programs that run AI models on it. Success means a predicted halving of joules per token against the baseline, within the accuracy rule.
+- Month 8. Working prototype. A reduced version of the design runs a language model of at least 1 billion parameters with these kernels on a reprogrammable FPGA chip. Success means outputs identical to the simulator and measured speed within 10% of its prediction.
 - Month 9. Chip layout. We complete the layout of the reference design for a manufacturing process that a chip manufacturer offers today. The outputs are power, speed and chip size after layout, the final joules per token for the accelerator and its memory, and the open release under the Apache 2.0 licence.
 
 The milestones prepare the next stage.
 
 - The Month 9 result decides Phase 2. We proceed to a test chip if the layout confirms the halving.
 - We deliver a costed plan for the test chip on a shared manufacturing run.
-- The baseline report, the measured results and the open release give Quettaflop AI the evidence that customers and investors ask for.
+- The chip design and the software kernels form a complete AI system. The published results give customers and investors evidence of its energy, speed and size.
 
 #### 16. What steps will you be taking to ensure successful delivery of your milestones?
 > Your response must consider how you will achieve these key milestones.
 > Your answer can be up to 400 words long.
 
+<!-- Draft 1 for the Whippet story, in plain language with bullets. 389 words of 400 with the bullet markers counted, 375 without. The split of tasks between the two researchers, the nightly tests, the meetings and the inputs are proposals for the applicant to confirm. Sources and the points to confirm are in research_notes.md, section 19. -->
 
+We deliver the milestones in three steps. Each step gives stronger evidence for the energy claim.
+
+- Measurement and simulation, months 1 to 6. We measure the NVIDIA baseline, test accuracy in software and add energy to the simulator. The design tool then selects the reference design. The prototype and the layout start after this selection.
+- Prototype, months 6 to 8. A reduced version runs on an FPGA board that is available immediately. It shows that the simulator predicts function and speed correctly.
+- Chip layout, months 6 to 9. The layout gives power, speed and chip size for a real manufacturing process. It is the strongest evidence before a chip is made.
+
+We keep the comparison fair. We run an AI model for which NVIDIA publishes results, with NVIDIA's own software, and first reproduce the published speed. We report the power of the whole module and of its graphics processor separately.
+
+Each task has an owner.
+
+- The project lead owns the plan and the decisions in months 3, 6 and 9.
+- One researcher leads the chip description, the prototype and the layout. The other leads the simulator, the design tool and the accuracy tests.
+- Quettaflop AI develops the software kernels, the low-level programs that run AI models on the chip.
+
+We monitor progress in three ways.
+
+- Each milestone has a pass mark and a written report. A missed pass mark triggers the fallback in the risk register.
+- Automated tests run every night. They compare the chip description, the simulator and the kernels on the same inputs.
+- The team meets every week. A monthly review with Quettaflop AI checks progress and updates the risk register.
+
+The baseline report and the final results are public, so others can repeat the measurements.
+
+The inputs are matched to the milestones.
+
+- Before the start. We apply for the chip design software and the process kit, because approval can take up to three months.
+- Month 1. We buy the NVIDIA module, a certified power analyser and an FPGA board that is in stock.
+- Months 1 to 3. The AI models are open and the MLCommons test is public.
+- From month 1. The PLENA chip description, compiler and simulator are the starting point.
+- Throughout. Accuracy tests and simulations run on University computing servers.
 
 #### 17. What skills, capabilities or experience does your team have that will help you deliver your innovation?
 > You must include any skills, knowledge, or experiences that are applicable.
@@ -239,29 +269,29 @@ The milestones prepare the next stage.
 > Provide specific examples and evidence where possible.
 > Your answer can be up to 400 words long.
 
-<!-- Draft 1 for the Whippet story, in plain language with bullets. 393 words of 400 with the bullet markers counted, 383 without. It makes no claim to be first. Sources and the points to confirm are in research_notes.md, sections 15 and 17. -->
+<!-- Draft 2 for the Whippet story, in plain language with bullets. 393 words of 400 with the bullet markers counted, 383 without. It makes no claim to be first. Sources are in research_notes.md, sections 15, 18 and 19. -->
 
 Whippet meets four kinds of competition.
 
 - NVIDIA robot modules lead the market. Their software is complete, and they already store the model at 4 bits and the record of the task at 8 bits. Their weakness is power and price. The largest module is rated at up to 130 W and lists at 4,999 US dollars in volume.
 - Low-power AI chips use a few watts but serve small models. Hailo states over 10 tokens per second on models of 2 billion parameters at 2.5 W.
 - Suppliers of accelerator designs share our business model. Expedera, Ceva, Synopsys and RaiderChip license proprietary designs that a customer builds into its own chip. Ceva signed 10 licences in one quarter of 2026.
-- A data centre is the main alternative. Servers are efficient because they batch requests, but the device needs a network connection and private data leaves it.
+- A data centre is the main alternative. Servers are efficient because they batch requests, but the device needs a network and private data leaves it.
 
-Research groups have published hardware for low-precision records and for one-pass attention, and software can already store the record at 4 bits. We therefore claim the combination in one open design.
+Research groups have published hardware for low-precision records and one-pass attention, and software can already store the record at 4 bits. We therefore claim the combination in one open design.
 
 Whippet differs in three ways.
 
 - It stores the model, the working values and the record of the task at 4 bits and computes attention in one pass. We found no commercial edge product that states a record below 8 bits or one-pass attention in hardware.
 - It is open under the Apache 2.0 licence. Customers can inspect, simulate and change the design before they pay.
-- An automated tool fits the design to the customer's AI model and power budget.
+- An automated tool fits the design to the customer's model and power budget.
 
-The evidence so far comes from simulations of data centre systems. PLENA reached up to 4.04 times the energy efficiency of an NVIDIA A100 and almost twice the useful computing for each unit of chip area of the best earlier design. Phase 1 adds edge evidence on the MLCommons test, where NVIDIA has a published result.
+The evidence so far comes from simulations of data centre systems. PLENA reached up to 4.04 times the energy efficiency of an NVIDIA A100 and almost twice the useful computing per unit of chip area of the best earlier design. Phase 1 adds edge evidence on the MLCommons test, where NVIDIA has a published result.
 
 NVIDIA can lower the precision of its record in software. Our advantage can last for three reasons.
 
 - The hardware is built for 4-bit storage and one-pass attention. Phase 1 tests whether a general processor can match its energy.
-- Software for a new chip is slow to write. Our joint KernelCraft study shows that AI agents can write correct low-level software for new chips.
+- Each customised chip needs new low-level software, called kernels. Quettaflop AI develops them, and our joint KernelCraft study shows that AI agents can write correct kernels for new chips.
 - The test chip in Phase 2 gives customers proof on silicon.
 
 #### 20. Route to market
@@ -278,7 +308,9 @@ NVIDIA can lower the precision of its record in software. Our advantage can last
 > Or the plain text box can be up to 400 words long.
 
 
+answer it in risk_analysis.tex
 
+<!-- Draft 1 of the risk register is in risk_analysis.tex. It compiles to two A4 pages with 14 risks and a table of key inputs. Its part "The three main risks" has 393 words with the bullet markers counted, so it also fits the text box. Lines that start with "% CHECK" in that file mark statements that the applicant has not yet confirmed. Sources are in research_notes.md, section 19. -->
 
 
 
